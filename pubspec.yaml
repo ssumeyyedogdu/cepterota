@@ -1,0 +1,65 @@
+name: cepterota
+description: "CepteROTA - Şehirleri keşfet, gezini planla, rotanı tek yerde topla."
+publish_to: 'none'
+version: 3.0.0+3
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  cached_network_image: ^4.1.1
+  crypto: ^3.0.8
+  firebase_auth: ^7.1.0
+  firebase_core: ^5.2.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_svg: ^2.5.1
+  flutter_tts: ^4.2.5
+  geolocator: ^14.1.2
+  google_maps_flutter: ^2.20.1
+  http: ^1.6.0
+  image_picker: ^1.2.4
+  intl: ^0.20.3
+  path: ^1.9.1
+  provider: ^6.1.5+1
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.6
+  sqflite_common_ffi_web: ^1.3.1
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/gorseller/
+    - assets/iller/
+
+  # Yazı tipi (SIL Open Font License): Manrope, değişken kalınlıklı
+  # geometrik sans-serif. Başlıklar ve metinler aynı aileden.
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/ikon/ikon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#E8494F"
+  adaptive_icon_foreground: "assets/ikon/ikon_on.png"
+  web:
+    generate: true
+    image_path: "assets/ikon/ikon.png"
+    background_color: "#E8494F"
+    theme_color: "#E8494F"
