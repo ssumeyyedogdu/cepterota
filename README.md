@@ -13,6 +13,16 @@ CepteROTA, gezilecek yeri bulma, gezi planı oluşturma, mesafe ve bütçe hesap
 <img src="screenshot_tool/cikti/05.png" width="180">
 </p>
 
+## Teslim dosyaları
+
+| Dosya | Bağlantı |
+|---|---|
+| Android kurulum dosyası (.apk) | [CepteROTA.apk](https://github.com/ssumeyyedogdu/cepterota/releases/latest/download/CepteROTA.apk) |
+| Proje raporu (.docx) | [CepteROTA_Proje_Raporu.docx](rapor/CepteROTA_Proje_Raporu.docx) |
+| Proje klasörü (.zip) | [CepteROTA_Proje.zip](https://github.com/ssumeyyedogdu/cepterota/releases/latest/download/CepteROTA_Proje.zip) |
+
+APK’yı kurmak için dosyayı Android telefona indirip açın ve istenirse “bilinmeyen kaynaklardan yükleme” iznini verin.
+
 ## Ekip ve modüller
 
 | Klasör | Sorumlu | İçerik |
