@@ -27,9 +27,9 @@ APK’yı kurmak için dosyayı Android telefona indirip açın ve istenirse “
 
 | Klasör | Sorumlu | İçerik |
 |---|---|---|
-| `lib/modul_a/` | Neşe Şeker | Giriş, kayıt, e-posta doğrulama, şifre güvenliği, giriş kilidi, Keşfet, yeni gezi, profil |
-| `lib/modul_b/` | Fatma Akyasan | Mekân listesi ve detayı, yorum ve puanlama, Gezilerim, gezi detayı |
-| `lib/modul_c/` | Sümeyye Doğdu | 81 il verisi, hata toleranslı arama, AI Rota planlayıcısı, konum ve mesafe, favoriler, sesli rehber, bütçe |
+| `lib/modul_a/` | Neşe Şeker ([@neseseker](https://github.com/neseseker)) | Giriş, kayıt, e-posta doğrulama, şifre güvenliği, giriş kilidi, Keşfet, yeni gezi, profil |
+| `lib/modul_b/` | Fatma Akyasan ([@FatmaAkysn](https://github.com/FatmaAkysn)) | Mekân listesi ve detayı, yorum ve puanlama, Gezilerim, gezi detayı |
+| `lib/modul_c/` | Sümeyye Doğdu ([@ssumeyyedogdu](https://github.com/ssumeyyedogdu)) | 81 il verisi, hata toleranslı arama, AI Rota planlayıcısı, konum ve mesafe, favoriler, sesli rehber, bütçe |
 | `lib/ortak/` | Grup | Tema, bileşenler, veritabanı, katalog, doğrulayıcılar |
 
 ## Öne çıkan özellikler
